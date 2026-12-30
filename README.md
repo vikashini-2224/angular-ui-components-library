@@ -1,3 +1,5 @@
+> **Repository status: documentation only.** This repository contains design and usage notes for an Angular UI component library. The component counts, implementation details and examples below describe the proposed project scope; no application source code is present here to verify them.
+
 # Angular UI Components Library
 
 A reusable, scalable Angular component library built to accelerate UI development across multiple projects. Includes 15+ production-ready components with TypeScript support and SCSS theming.
